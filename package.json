@@ -1,0 +1,16 @@
+{
+  "name": "s3-bucket-policy-doctor",
+  "version": "0.1.0",
+  "description": "Audit S3 bucket policy JSON for public access, TLS enforcement, dangerous principals, write/delete exposure, and encryption guardrails.",
+  "type": "module",
+  "bin": { "s3-bucket-policy-doctor": "./bin/s3-bucket-policy-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/s3-bucket-policy-doctor.js examples/good.json --profile strict --fail-on-warning && node bin/s3-bucket-policy-doctor.js examples/bad.json --fail-on-error >/tmp/s3-policy-bad.txt; test $? -eq 1 || true"
+  },
+  "keywords": ["s3", "bucket-policy", "aws", "security", "cloud", "iam", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}

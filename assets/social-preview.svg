@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <circle cx="1030" cy="125" r="215" fill="#f97316" opacity="0.24"/>
+  <circle cx="145" cy="540" r="230" fill="#38bdf8" opacity="0.16"/>
+  <text x="76" y="215" fill="#f8fafc" font-family="Arial, sans-serif" font-size="70" font-weight="700">s3-bucket-policy-doctor</text>
+  <text x="80" y="308" fill="#fed7aa" font-family="Arial, sans-serif" font-size="34">Catch public S3 policy mistakes fast</text>
+  <text x="80" y="398" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="30">Public access • TLS • encryption • wildcard scope</text>
+  <rect x="80" y="468" width="535" height="64" rx="18" fill="#f97316"/>
+  <text x="110" y="510" fill="#fff7ed" font-family="Arial, sans-serif" font-size="30" font-weight="700">npx s3-bucket-policy-doctor</text>
+</svg>
